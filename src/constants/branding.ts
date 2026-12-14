@@ -17,9 +17,9 @@ export const BRANDING = {
     'AI-powered Code Reviewer, Bug Detector and Debugging Assistant. Inline Error Lens, Complexity Metrics, Multi-Language Linter, Prettier Formatter, and Security Scans.',
 
   /** Publisher and packaging metadata */
-  PACKAGE_NAME: 'revion',
+  PACKAGE_NAME: 'revion-code-intelligence',
   PUBLISHER_ID: 'Revion',
-  EXTENSION_ID: 'Revion.revion',
+  EXTENSION_ID: 'Revion.revion-code-intelligence',
 
   /** Command palette category and namespace */
   COMMAND_CATEGORY: 'Revion',
@@ -80,7 +80,7 @@ export const BRANDING = {
   ],
 
   /** URLs and Help links */
-  MARKETPLACE_URL: 'https://marketplace.visualstudio.com/items?itemName=Revion.revion',
+  MARKETPLACE_URL: 'https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence',
   REPOSITORY_URL: 'https://github.com/krishna-Deshmukh13/Fixora-AI---Extension',
   ISSUES_URL: 'https://github.com/krishna-Deshmukh13/Fixora-AI---Extension/issues',
   AI_STUDIO_URL: 'https://aistudio.google.com/app/apikey',

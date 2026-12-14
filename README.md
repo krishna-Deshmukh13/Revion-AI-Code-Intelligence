@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion"><img src="https://img.shields.io/badge/VS%20Code%20Marketplace-Revion-007ACC.svg?style=for-the-badge&logo=visual-studio-code" alt="Visual Studio Marketplace" /></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion"><img src="https://img.shields.io/badge/Publisher-Revion-brightgreen.svg?style=for-the-badge" alt="Publisher Revion" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence"><img src="https://img.shields.io/badge/VS%20Code%20Marketplace-Revion-007ACC.svg?style=for-the-badge&logo=visual-studio-code" alt="Visual Studio Marketplace" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence"><img src="https://img.shields.io/badge/Publisher-Revion-brightgreen.svg?style=for-the-badge" alt="Publisher Revion" /></a>
   <a href="https://github.com/krishna-Deshmukh13/Fixora-AI---Extension"><img src="https://img.shields.io/badge/Tests-219%20Passed%20(41%20Suites)-success.svg?style=for-the-badge" alt="Tests" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License" /></a>
 </p>
@@ -22,9 +22,9 @@
 > **Revion is built for VS Code developers worldwide.**  
 > Install directly inside VS Code by searching for **`Revion`** in your Extensions panel (`Ctrl + Shift + X`), or run:
 > ```bash
-> code --install-extension Revion.revion
+> code --install-extension Revion.revion-code-intelligence
 > ```
-> 👉 **[View on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Revion.revion)**
+> 👉 **[View on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence)**
 
 ---
 
@@ -242,7 +242,7 @@ Revion is co-developed and authored by **Krishna Deshmukh** and **Nida Latif**:
 - **LinkedIn**: [https://www.linkedin.com/in/nida-latif-0aa912237](https://www.linkedin.com/in/nida-latif-0aa912237)
 
 ### Project Links
-- **Publisher**: `Revion` (`Revion.revion`)
+- **Publisher**: `Revion` (`Revion.revion-code-intelligence`)
 - **Repository**: [https://github.com/krishna-Deshmukh13/Fixora-AI---Extension](https://github.com/krishna-Deshmukh13/Fixora-AI---Extension)
 
 ---

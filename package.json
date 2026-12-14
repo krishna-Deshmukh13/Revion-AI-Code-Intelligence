@@ -1,5 +1,5 @@
 {
-  "name": "revion",
+  "name": "revion-code-intelligence",
   "displayName": "Revion",
   "description": "Find → Understand → Preview → Fix → Verify. Intelligent code review, EJS/mixed-template diagnostics, native Error Lens, complexity metrics, safe diff auto-fixes, and context-aware AI assistant (Google Gemini / local Ollama).",
   "version": "1.0.0",

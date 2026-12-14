@@ -1,7 +1,7 @@
 # Revion v1.0.0 Release Readiness Report
 
 **Extension:** Revion  
-**Marketplace Identifier:** `Revion.revion`  
+**Marketplace Identifier:** `Revion.revion-code-intelligence`  
 **Publisher:** `Revion`  
 **Authors:** Krishna Deshmukh (`krishnadeshmukh721@gmail.com`) & Nida Latif (`nidalatif911@gmail.com`)  
 **Release Target:** Version `1.0.0`  
@@ -14,7 +14,7 @@
 
 All technical phases (**Phase A–F** of Revion 2.0 + Stages 00–04) have been implemented, compiled, linted, unit-tested, and packaged.
 
-Zero blocking defects remain. Zero security regressions detected. All internal `fixora.*` command IDs, settings, SecretStorage keys, and local history schemas remain compatible while publishing cleanly as **`Revion.revion` (`v1.0.0`)**.
+Zero blocking defects remain. Zero security regressions detected. All internal `fixora.*` command IDs, settings, SecretStorage keys, and local history schemas remain compatible while publishing cleanly as **`Revion.revion-code-intelligence` (`v1.0.0`)**.
 
 ---
 
@@ -26,12 +26,12 @@ Zero blocking defects remain. Zero security regressions detected. All internal `
 | **TypeScript Typecheck** | `tsc -p ./ --noEmit` | Entire project (`src/`, `test/`) | 0 type errors | **100% PASS** |
 | **Production Bundler** | `node esbuild.js --production` | Minified `dist/extension.js` | 0 errors | **100% PASS** |
 | **Linter Check** | `npm run lint` | TypeScript type-safe syntax | 0 warnings | **100% PASS** |
-| **Production Packaging** | `vsce package` | `revion-1.0.0.vsix` | Clean VSIX without source maps | **100% PASS** |
+| **Production Packaging** | `vsce package` | `revion-code-intelligence-1.0.0.vsix` | Clean VSIX without source maps | **100% PASS** |
 
 ### Platform Verification Honesty Note:
 - **Windows (x64)**: Fully tested and verified locally on host (`compile`, `lint`, `vitest`, `vsce package`).
 - **Linux & macOS**: Defined in `docs/ci-workflow.yml`; not executed in a live Linux/macOS runner yet in this environment.
-- **VS Code Extension Host UI**: Verified via mocked VS Code API unit tests (`sidebarProvider.test.ts`, `fixEngine.test.ts`, `ejsAnalyzer.test.ts`, `smartAnalyzeEngine.test.ts`); interactive manual inspection in live VS Code desktop is recommended after installing `revion-1.0.0.vsix`.
+- **VS Code Extension Host UI**: Verified via mocked VS Code API unit tests (`sidebarProvider.test.ts`, `fixEngine.test.ts`, `ejsAnalyzer.test.ts`, `smartAnalyzeEngine.test.ts`); interactive manual inspection in live VS Code desktop is recommended after installing `revion-code-intelligence-1.0.0.vsix`.
 
 ---
 

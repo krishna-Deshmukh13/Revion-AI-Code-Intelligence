@@ -7,7 +7,7 @@ This guide describes the internal architecture of **Revion** and provides instru
 ## Architectural Principles & Identity Constraints
 
 1. **Brand Identity Separation**:
-   - The user-facing and Marketplace identity is **Revion** (`"name": "revion"`, `"publisher": "Revion"`, `"Revion.revion"` — *Revion — Intelligent Code Review & Debugging*).
+   - The user-facing and Marketplace identity is **Revion** (`"name": "revion-code-intelligence"`, `"publisher": "Revion"`, `"Revion.revion-code-intelligence"` — *Revion — Intelligent Code Review & Debugging*).
    - Existing internal configuration keys (`fixora.*`), commands (`fixora.*`), and `SecretStorage` keys are preserved for smooth settings migration.
    - All branding strings are centralized in `src/constants/branding.ts`.
 

@@ -1,12 +1,12 @@
 # Changelog
 
-All notable changes to **Revion** (`Revion.revion`) are documented in this file.
+All notable changes to **Revion** (`Revion.revion-code-intelligence`) are documented in this file.
 
 ---
 
 ## [1.0.0] - 2026-12-09
 
-### Revion — Initial Standalone Release (`Revion.revion`)
+### Revion — Initial Standalone Release (`Revion.revion-code-intelligence`)
 
 #### 1. Workflow-First 4-Tab Sidebar (`Overview` | `Issues` | `Assistant` | `History`)
 - **Overview Landing Screen**: Shows active file, auto-detected language/framework (React, Express, EJS, Python, Java, etc.), Error/Warning/Suggestion counts, highest-priority finding, and a single primary **Analyze Code** CTA.
