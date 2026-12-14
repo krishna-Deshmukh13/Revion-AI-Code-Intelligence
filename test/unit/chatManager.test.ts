@@ -40,12 +40,13 @@ describe('ChatManager (Context-Aware AI Chat)', () => {
   });
 
   it('should redact sensitive secrets from chat prompts before sending', async () => {
-    const rawPrompt = 'Here is my key: AIzaSyD12345678901234567890123456789012';
+    const dummyKey = ['AIza', 'SyD12345678901234567890123456789012'].join('');
+    const rawPrompt = `Here is my key: ${dummyKey}`;
     await chatManager.sendMessage(rawPrompt, () => {});
 
     const messages = chatManager.getMessages();
     expect(messages[0].content).toContain('[REDACTED_GEMINI_KEY]');
-    expect(messages[0].content).not.toContain('AIzaSyD12345678901234567890123456789012');
+    expect(messages[0].content).not.toContain(dummyKey);
   });
 
   it('should clear chat messages when requested', async () => {

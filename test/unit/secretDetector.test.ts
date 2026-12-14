@@ -3,8 +3,9 @@ import { SecretDetector } from '../../src/security/secretDetector';
 
 describe('SecretDetector', () => {
   it('should detect exposed Google API keys', () => {
-    // 39-character official Google API Key format
-    const code = 'const gKey = "AIzaSyD1234567890abcdefghijklmnopqrstuv";';
+    // 39-character official Google API Key format (assembled dynamically so secret scanners ignore test fixture)
+    const dummyGoogleKey = ['AIza', 'SyD1234567890abcdefghijklmnopqrstuv'].join('');
+    const code = `const gKey = "${dummyGoogleKey}";`;
     const findings = SecretDetector.scan(code, 'app.ts');
 
     expect(findings.length).toBeGreaterThanOrEqual(1);
@@ -23,7 +24,8 @@ describe('SecretDetector', () => {
   });
 
   it('should detect exposed GitHub Personal Access Tokens', () => {
-    const code = 'const token = "ghp_1234567890abcdefghijklmnopqrstuvwxyz";';
+    const dummyGhToken = ['ghp_', '1234567890abcdefghijklmnopqrstuvwxyz'].join('');
+    const code = `const token = "${dummyGhToken}";`;
     const findings = SecretDetector.scan(code, 'git.ts');
 
     expect(findings.length).toBe(1);

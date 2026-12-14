@@ -104,7 +104,7 @@ describe('Edge Cases & Security Hardening (Stage 14)', () => {
   describe('Large File & Resource Guardrails', () => {
     it('should throw when file exceeds maxFileSizeKB configuration', async () => {
       const aiManager = AIManager.initialize(mockContext);
-      secretStore['fixora.geminiApiKey'] = 'AIzaSyTestKeyValid1234567890abcdefgh';
+      secretStore['fixora.geminiApiKey'] = ['AIza', 'SyTestKeyValid1234567890abcdefgh'].join('');
 
       // 600 KB file when default maxFileSizeKB is 100 KB
       const massiveCode = 'x'.repeat(600 * 1024);

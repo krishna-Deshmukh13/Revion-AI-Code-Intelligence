@@ -35,10 +35,12 @@ describe('PrivacyManager', () => {
   it('should redact sensitive credentials from code before transmission', () => {
     const manager = PrivacyManager.initialize(mockContext);
 
+    const dummyGoogleKey = ['AIza', 'SyD-1234567890abcdefghijklmnopqrstu'].join('');
+    const dummyGhToken = ['ghp_', '1234567890abcdefghijklmnopqrstuvwxyz'].join('');
     const dirtyCode = `
-      const googleKey = "AIzaSyD-1234567890abcdefghijklmnopqrstu";
+      const googleKey = "${dummyGoogleKey}";
       const awsKey = "AKIAIOSFODNN7EXAMPLE";
-      const ghToken = "ghp_1234567890abcdefghijklmnopqrstuvwxyz";
+      const ghToken = "${dummyGhToken}";
       const jwtToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIn0.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c";
       const keyPem = \`-----BEGIN RSA PRIVATE KEY-----
 MIIEowIBAAKCAQEA0Y123456789abcdef
@@ -47,13 +49,13 @@ MIIEowIBAAKCAQEA0Y123456789abcdef
 
     const sanitized = manager.sanitizeCodeForTransmission(dirtyCode);
 
-    expect(sanitized).not.toContain('AIzaSyD-1234567890abcdefghijklmnopqrstu');
+    expect(sanitized).not.toContain(dummyGoogleKey);
     expect(sanitized).toContain('[REDACTED_GOOGLE_API_KEY]');
 
     expect(sanitized).not.toContain('AKIAIOSFODNN7EXAMPLE');
     expect(sanitized).toContain('[REDACTED_AWS_KEY]');
 
-    expect(sanitized).not.toContain('ghp_1234567890abcdefghijklmnopqrstuvwxyz');
+    expect(sanitized).not.toContain(dummyGhToken);
     expect(sanitized).toContain('[REDACTED_GITHUB_PAT]');
 
     expect(sanitized).not.toContain('eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9');
