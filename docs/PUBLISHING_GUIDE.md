@@ -1,6 +1,6 @@
-# Fixora AI: Official VS Code Marketplace Publishing Guide
+# Revion: Official VS Code Marketplace Publishing Guide
 
-This guide provides end-to-end instructions for publishing **Fixora AI** to the official Visual Studio Code Marketplace so developers globally can discover and install it directly via `Ctrl + Shift + X`.
+This guide provides end-to-end instructions for publishing **Revion - AI Code Intelligence** (`Revion.revion-code-intelligence`) to the official Visual Studio Code Marketplace so developers globally can discover and install it directly via `Ctrl + Shift + X`.
 
 ---
 
@@ -21,8 +21,8 @@ This guide provides end-to-end instructions for publishing **Fixora AI** to the 
 2. Sign in with your Microsoft account.
 3. Click **Create Publisher**.
 4. Fill in the required details:
-   - **Publisher ID**: `FixoraFoundation` (must match the `"publisher"` field in `package.json`).
-   - **Display Name**: `Fixora.foundation` (this is what appears under the icon in VS Code!).
+   - **Publisher ID**: `Revion` (must match the `"publisher"` field in `package.json`).
+   - **Display Name**: `Revion` (this is what appears under the icon in VS Code!).
    - **Support Email**: `krishnadeshmukh721@gmail.com`.
 5. Click **Create**.
 
@@ -36,7 +36,7 @@ A Personal Access Token (PAT) is required by `vsce` to authenticate with the Mar
 2. In the top-right corner, click your user profile icon and select **Personal access tokens**.
 3. Click **+ New Token**.
 4. Configure token settings:
-   - **Name**: `VS Code Marketplace - Fixora AI`.
+   - **Name**: `VS Code Marketplace - Revion`.
    - **Organization**: Select **All accessible organizations**.
    - **Expiration**: 90 days (or 1 year).
    - **Scopes**: Click **Show all scopes** at the bottom, scroll down to **Marketplace**, and check:
@@ -52,17 +52,17 @@ A Personal Access Token (PAT) is required by `vsce` to authenticate with the Mar
 Open your terminal and authenticate `vsce` with your publisher name and PAT:
 
 ```powershell
-vsce login FixoraFoundation
+vsce login Revion
 ```
 
 When prompted:
 ```text
-Personal Access Token for publisher 'FixoraFoundation': [PASTE_YOUR_AZURE_DEVOPS_PAT_HERE]
+Personal Access Token for publisher 'Revion': [PASTE_YOUR_AZURE_DEVOPS_PAT_HERE]
 ```
 
 You will see:
 ```text
-The Personal Access Token verification succeeded for the publisher 'FixoraFoundation'.
+The Personal Access Token verification succeeded for the publisher 'Revion'.
 ```
 
 ---
@@ -72,23 +72,22 @@ The Personal Access Token verification succeeded for the publisher 'FixoraFounda
 Before publishing publicly, verify that the production package builds cleanly:
 
 ```powershell
-cd C:\Users\krish\.gemini\antigravity\scratch\fixora-ai
 npm run package
 ```
 
 Ensure the package generation completes with zero errors:
 ```text
-DONE Packaged: fixora-ai-0.1.0.vsix
+DONE Packaged: revion-code-intelligence-1.0.0.vsix
 ```
 
 You can test installing the generated `.vsix` into your local VS Code by running:
 ```powershell
-code --install-extension fixora-ai-0.1.0.vsix
+code --install-extension revion-code-intelligence-1.0.0.vsix
 ```
 
 ---
 
-## Step 5: Publish Fixora AI to the Marketplace
+## Step 5: Publish Revion to the Marketplace
 
 Publish the package directly to the marketplace using `vsce`:
 
@@ -103,7 +102,7 @@ VSCE will:
 
 You will see:
 ```text
-Publishing fixora-ai@0.1.0...
+Publishing Revion.revion-code-intelligence@1.0.0...
 Your extension will be live in a few minutes.
 ```
 
@@ -113,7 +112,7 @@ Your extension will be live in a few minutes.
 
 1. Wait approximately 5 to 10 minutes for Microsoft's automated security verification and CDN indexing to finish.
 2. Visit your public marketplace page:
-   `https://marketplace.visualstudio.com/items?itemName=fixora-ai.fixora-ai`
+   `https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence`
 3. Verify that:
    - The logo and banners render properly.
    - The README, feature documentation, and badges display correctly.
@@ -127,11 +126,11 @@ Now verify the experience for end users anywhere in the world:
 
 1. Open **Visual Studio Code**.
 2. Press `Ctrl + Shift + X`.
-3. Search for **`Fixora AI`**.
+3. Search for **`Revion`**.
 4. The extension will appear in the search results.
 5. Click **Install**.
-6. Press `Ctrl + Shift + P` -> **`Fixora AI: Configure Gemini API Key`**.
-7. Start using Fixora AI!
+6. Press `Ctrl + Shift + P` -> **`Revion: Configure Gemini API Key`**.
+7. Start using Revion!
 
 ---
 

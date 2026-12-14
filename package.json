@@ -23,11 +23,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/krishna-Deshmukh13/Fixora-AI---Extension.git"
+    "url": "https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence.git"
   },
-  "homepage": "https://github.com/krishna-Deshmukh13/Fixora-AI---Extension#readme",
+  "homepage": "https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence#readme",
   "bugs": {
-    "url": "https://github.com/krishna-Deshmukh13/Fixora-AI---Extension/issues"
+    "url": "https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence/issues"
   },
   "engines": {
     "vscode": "^1.90.0"

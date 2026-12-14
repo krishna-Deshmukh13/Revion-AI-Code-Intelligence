@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence"><img src="https://img.shields.io/badge/VS%20Code%20Marketplace-Revion-007ACC.svg?style=for-the-badge&logo=visual-studio-code" alt="Visual Studio Marketplace" /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence"><img src="https://img.shields.io/badge/Publisher-Revion-brightgreen.svg?style=for-the-badge" alt="Publisher Revion" /></a>
-  <a href="https://github.com/krishna-Deshmukh13/Fixora-AI---Extension"><img src="https://img.shields.io/badge/Tests-219%20Passed%20(41%20Suites)-success.svg?style=for-the-badge" alt="Tests" /></a>
+  <a href="https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence"><img src="https://img.shields.io/badge/Tests-219%20Passed%20(41%20Suites)-success.svg?style=for-the-badge" alt="Tests" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License" /></a>
 </p>
 
@@ -243,7 +243,7 @@ Revion is co-developed and authored by **Krishna Deshmukh** and **Nida Latif**:
 
 ### Project Links
 - **Publisher**: `Revion` (`Revion.revion-code-intelligence`)
-- **Repository**: [https://github.com/krishna-Deshmukh13/Fixora-AI---Extension](https://github.com/krishna-Deshmukh13/Fixora-AI---Extension)
+- **Repository**: [https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence](https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence)
 
 ---
 

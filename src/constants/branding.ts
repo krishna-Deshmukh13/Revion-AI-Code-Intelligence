@@ -81,8 +81,8 @@ export const BRANDING = {
 
   /** URLs and Help links */
   MARKETPLACE_URL: 'https://marketplace.visualstudio.com/items?itemName=Revion.revion-code-intelligence',
-  REPOSITORY_URL: 'https://github.com/krishna-Deshmukh13/Fixora-AI---Extension',
-  ISSUES_URL: 'https://github.com/krishna-Deshmukh13/Fixora-AI---Extension/issues',
+  REPOSITORY_URL: 'https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence',
+  ISSUES_URL: 'https://github.com/krishna-Deshmukh13/Revion-AI-Code-Intelligence/issues',
   AI_STUDIO_URL: 'https://aistudio.google.com/app/apikey',
   TERMS_URL: 'https://ai.google.dev/gemini-api/terms',
 } as const;

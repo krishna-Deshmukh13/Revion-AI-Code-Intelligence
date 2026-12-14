@@ -1,6 +1,6 @@
-# Revion Installation Guide (Fixora AI)
+# Revion Installation Guide
 
-This guide walks you through installing and configuring **Revion** (Marketplace ID: `FixoraFoundation.fixora-ai`) on Visual Studio Code.
+This guide walks you through installing and configuring **Revion** (Marketplace ID: `Revion.revion-code-intelligence`) on Visual Studio Code.
 
 ---
 
@@ -10,7 +10,7 @@ This guide walks you through installing and configuring **Revion** (Marketplace 
 
 1. Open **Visual Studio Code**.
 2. Open the Extensions panel by pressing `Ctrl + Shift + X` (or `Cmd + Shift + X` on macOS).
-3. In the search bar at the top, type **`Revion`** or **`Fixora AI`**.
+3. In the search bar at the top, type **`Revion`**.
 4. Click the **Install** button on the Revion extension card.
 5. Once installation finishes, you will see the Revion brand icon appear in the Activity Bar on the left side of your editor.
 
@@ -31,7 +31,7 @@ If you have downloaded the production `.vsix` file:
 #### Option B: Using the Command Line
 Open your terminal (PowerShell, Command Prompt, or bash) and run:
 ```bash
-code --install-extension fixora-ai-0.2.0.vsix
+code --install-extension revion-code-intelligence-1.0.0.vsix
 ```
 
 ---
