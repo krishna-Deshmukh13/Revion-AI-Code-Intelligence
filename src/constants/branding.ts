@@ -11,7 +11,7 @@
 export const BRANDING = {
   /** User-facing brand and product identity */
   PRODUCT_NAME: 'Revion',
-  DISPLAY_NAME: 'Revion — Intelligent Code Review & Debugging',
+  DISPLAY_NAME: 'Revion - AI Code Intelligence',
   TAGLINE: 'Intelligent Code Review & Debugging Assistant',
   SHORT_DESCRIPTION:
     'AI-powered Code Reviewer, Bug Detector and Debugging Assistant. Inline Error Lens, Complexity Metrics, Multi-Language Linter, Prettier Formatter, and Security Scans.',
